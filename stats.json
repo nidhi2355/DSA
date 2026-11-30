@@ -1,12 +1,12 @@
 {
-  "totalSolved": 382,
+  "totalSolved": 383,
   "currentStreak": 53,
   "maxStreak": 53,
   "lastSyncDate": "2026-11-30",
-  "todayCount": 4,
+  "todayCount": 5,
   "difficultyCounts": {
     "easy": 87,
-    "medium": 218,
+    "medium": 219,
     "hard": 46,
     "basic": 31
   },
@@ -392,7 +392,8 @@
     "LeetCode_Apply_Discount_Every_n_Orders": true,
     "LeetCode_Apply_Discount_to_Prices": true,
     "LeetCode_Consecutive_Characters": true,
-    "LeetCode_Minimum_Operations_to_Make_a_Rotated_Palindrome_I": true
+    "LeetCode_Minimum_Operations_to_Make_a_Rotated_Palindrome_I": true,
+    "LeetCode_Swap_For_Longest_Repeated_Character_Substring": true
   },
   "activityHistory": {
     "2026-08-25": 4,
@@ -491,12 +492,13 @@
     "2026-11-27": 1,
     "2026-11-28": 1,
     "2026-11-29": 1,
-    "2026-11-30": 4
+    "2026-11-30": 5
   },
   "todayProblems": [
     "Apply Discount Every n Orders",
     "Apply Discount to Prices",
     "Consecutive Characters",
-    "Minimum Operations to Make a Rotated Palindrome I"
+    "Minimum Operations to Make a Rotated Palindrome I",
+    "Swap For Longest Repeated Character Substring"
   ]
 }

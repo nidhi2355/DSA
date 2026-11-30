@@ -382,3 +382,4 @@
 | 380 | [Apply Discount to Prices](./LeetCode/Medium/Apply%20Discount%20to%20Prices) | [LeetCode](https://leetcode.com/problems/apply-discount-to-prices/) | Medium | 30 Nov 2026 | 02:43 pm |
 | 381 | [Consecutive Characters](./LeetCode/Easy/Consecutive%20Characters) | [LeetCode](https://leetcode.com/problems/consecutive-characters/) | Easy | 30 Nov 2026 | 02:49 pm |
 | 382 | [Minimum Operations to Make a Rotated Palindrome I](./LeetCode/Medium/Minimum%20Operations%20to%20Make%20a%20Rotated%20Palindrome%20I) | [LeetCode](https://leetcode.com/problems/minimum-operations-to-make-a-rotated-palindrome-i/) | Medium | 30 Nov 2026 | 08:12 pm |
+| 383 | [Swap For Longest Repeated Character Substring](./LeetCode/Medium/Swap%20For%20Longest%20Repeated%20Character%20Substring) | [LeetCode](https://leetcode.com/problems/swap-for-longest-repeated-character-substring/) | Medium | 30 Nov 2026 | 09:09 pm |
