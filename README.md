@@ -380,3 +380,4 @@
 | 378 | [Process Restricted Friend Requests](./LeetCode/Hard/Process%20Restricted%20Friend%20Requests) | [LeetCode](https://leetcode.com/problems/process-restricted-friend-requests/) | Hard | 29 Nov 2026 | 01:42 pm |
 | 379 | [Apply Discount Every n Orders](./LeetCode/Medium/Apply%20Discount%20Every%20n%20Orders) | [LeetCode](https://leetcode.com/problems/apply-discount-every-n-orders/) | Medium | 30 Nov 2026 | 02:34 pm |
 | 380 | [Apply Discount to Prices](./LeetCode/Medium/Apply%20Discount%20to%20Prices) | [LeetCode](https://leetcode.com/problems/apply-discount-to-prices/) | Medium | 30 Nov 2026 | 02:43 pm |
+| 381 | [Consecutive Characters](./LeetCode/Easy/Consecutive%20Characters) | [LeetCode](https://leetcode.com/problems/consecutive-characters/) | Easy | 30 Nov 2026 | 02:49 pm |
