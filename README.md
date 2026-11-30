@@ -381,3 +381,4 @@
 | 379 | [Apply Discount Every n Orders](./LeetCode/Medium/Apply%20Discount%20Every%20n%20Orders) | [LeetCode](https://leetcode.com/problems/apply-discount-every-n-orders/) | Medium | 30 Nov 2026 | 02:34 pm |
 | 380 | [Apply Discount to Prices](./LeetCode/Medium/Apply%20Discount%20to%20Prices) | [LeetCode](https://leetcode.com/problems/apply-discount-to-prices/) | Medium | 30 Nov 2026 | 02:43 pm |
 | 381 | [Consecutive Characters](./LeetCode/Easy/Consecutive%20Characters) | [LeetCode](https://leetcode.com/problems/consecutive-characters/) | Easy | 30 Nov 2026 | 02:49 pm |
+| 382 | [Minimum Operations to Make a Rotated Palindrome I](./LeetCode/Medium/Minimum%20Operations%20to%20Make%20a%20Rotated%20Palindrome%20I) | [LeetCode](https://leetcode.com/problems/minimum-operations-to-make-a-rotated-palindrome-i/) | Medium | 30 Nov 2026 | 08:12 pm |
