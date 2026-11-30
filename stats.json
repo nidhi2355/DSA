@@ -1,12 +1,12 @@
 {
-  "totalSolved": 378,
-  "currentStreak": 52,
-  "maxStreak": 52,
-  "lastSyncDate": "2026-11-29",
+  "totalSolved": 379,
+  "currentStreak": 53,
+  "maxStreak": 53,
+  "lastSyncDate": "2026-11-30",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 86,
-    "medium": 215,
+    "medium": 216,
     "hard": 46,
     "basic": 31
   },
@@ -388,7 +388,8 @@
     "LeetCode_Stone_Removal_Game": true,
     "LeetCode_Maximum_Number_of_Items_From_Sale_I": true,
     "LeetCode_Maximum_Number_of_Items_From_Sale_II": true,
-    "LeetCode_Process_Restricted_Friend_Requests": true
+    "LeetCode_Process_Restricted_Friend_Requests": true,
+    "LeetCode_Apply_Discount_Every_n_Orders": true
   },
   "activityHistory": {
     "2026-08-25": 4,
@@ -486,9 +487,10 @@
     "2026-11-26": 1,
     "2026-11-27": 1,
     "2026-11-28": 1,
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-11-30": 1
   },
   "todayProblems": [
-    "Process Restricted Friend Requests"
+    "Apply Discount Every n Orders"
   ]
 }
