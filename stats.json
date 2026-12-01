@@ -1,12 +1,12 @@
 {
-  "totalSolved": 385,
+  "totalSolved": 386,
   "currentStreak": 54,
   "maxStreak": 54,
   "lastSyncDate": "2026-12-01",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 87,
-    "medium": 221,
+    "medium": 222,
     "hard": 46,
     "basic": 31
   },
@@ -395,7 +395,8 @@
     "LeetCode_Minimum_Operations_to_Make_a_Rotated_Palindrome_I": true,
     "LeetCode_Swap_For_Longest_Repeated_Character_Substring": true,
     "LeetCode_Ugly_Number_III": true,
-    "LeetCode_Perfect_Squares": true
+    "LeetCode_Perfect_Squares": true,
+    "LeetCode_Reconstruct_Original_Digits_from_English": true
   },
   "activityHistory": {
     "2026-08-25": 4,
@@ -495,10 +496,11 @@
     "2026-11-28": 1,
     "2026-11-29": 1,
     "2026-11-30": 5,
-    "2026-12-01": 2
+    "2026-12-01": 3
   },
   "todayProblems": [
     "Ugly Number III",
-    "Perfect Squares"
+    "Perfect Squares",
+    "Reconstruct Original Digits from English"
   ]
 }
