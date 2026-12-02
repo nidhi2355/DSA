@@ -1,12 +1,12 @@
 {
-  "totalSolved": 386,
-  "currentStreak": 54,
-  "maxStreak": 54,
-  "lastSyncDate": "2026-12-01",
-  "todayCount": 3,
+  "totalSolved": 387,
+  "currentStreak": 55,
+  "maxStreak": 55,
+  "lastSyncDate": "2026-12-02",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 87,
-    "medium": 222,
+    "medium": 223,
     "hard": 46,
     "basic": 31
   },
@@ -396,7 +396,8 @@
     "LeetCode_Swap_For_Longest_Repeated_Character_Substring": true,
     "LeetCode_Ugly_Number_III": true,
     "LeetCode_Perfect_Squares": true,
-    "LeetCode_Reconstruct_Original_Digits_from_English": true
+    "LeetCode_Reconstruct_Original_Digits_from_English": true,
+    "LeetCode_Smallest_String_With_Swaps": true
   },
   "activityHistory": {
     "2026-08-25": 4,
@@ -496,11 +497,10 @@
     "2026-11-28": 1,
     "2026-11-29": 1,
     "2026-11-30": 5,
-    "2026-12-01": 3
+    "2026-12-01": 3,
+    "2026-12-02": 1
   },
   "todayProblems": [
-    "Ugly Number III",
-    "Perfect Squares",
-    "Reconstruct Original Digits from English"
+    "Smallest String With Swaps"
   ]
 }

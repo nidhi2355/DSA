@@ -386,3 +386,4 @@
 | 384 | [Ugly Number III](./LeetCode/Medium/Ugly%20Number%20III) | [LeetCode](https://leetcode.com/problems/ugly-number-iii/) | Medium | 01 Dec 2026 | 03:58 pm |
 | 385 | [Perfect Squares](./LeetCode/Medium/Perfect%20Squares) | [LeetCode](https://leetcode.com/problems/perfect-squares/) | Medium | 01 Dec 2026 | 09:27 pm |
 | 386 | [Reconstruct Original Digits from English](./LeetCode/Medium/Reconstruct%20Original%20Digits%20from%20English) | [LeetCode](https://leetcode.com/problems/reconstruct-original-digits-from-english/) | Medium | 01 Dec 2026 | 09:41 pm |
+| 387 | [Smallest String With Swaps](./LeetCode/Medium/Smallest%20String%20With%20Swaps) | [LeetCode](https://leetcode.com/problems/smallest-string-with-swaps/) | Medium | 02 Dec 2026 | 02:24 pm |
