@@ -1,11 +1,11 @@
 {
-  "totalSolved": 390,
+  "totalSolved": 391,
   "currentStreak": 57,
   "maxStreak": 57,
   "lastSyncDate": "2026-12-04",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
-    "easy": 88,
+    "easy": 89,
     "medium": 224,
     "hard": 47,
     "basic": 31
@@ -400,7 +400,8 @@
     "LeetCode_Smallest_String_With_Swaps": true,
     "LeetCode_Minimum_Number_of_Days_to_Make_m_Bouquets": true,
     "LeetCode_Sort_Items_by_Groups_Respecting_Dependencies": true,
-    "LeetCode_Range_Sum_of_BST": true
+    "LeetCode_Range_Sum_of_BST": true,
+    "LeetCode_First_Matching_Character_From_Both_Ends": true
   },
   "activityHistory": {
     "2026-08-25": 4,
@@ -503,9 +504,10 @@
     "2026-12-01": 3,
     "2026-12-02": 2,
     "2026-12-03": 1,
-    "2026-12-04": 1
+    "2026-12-04": 2
   },
   "todayProblems": [
-    "Range Sum of BST"
+    "Range Sum of BST",
+    "First Matching Character From Both Ends"
   ]
 }
