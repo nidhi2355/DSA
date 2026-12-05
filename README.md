@@ -391,3 +391,4 @@
 | 389 | [Sort Items by Groups Respecting Dependencies](./LeetCode/Hard/Sort%20Items%20by%20Groups%20Respecting%20Dependencies) | [LeetCode](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | Hard | 03 Dec 2026 | 07:30 am |
 | 390 | [Range Sum of BST](./LeetCode/Easy/Range%20Sum%20of%20BST) | [LeetCode](https://leetcode.com/problems/range-sum-of-bst/) | Easy | 04 Dec 2026 | 08:16 am |
 | 391 | [First Matching Character From Both Ends](./LeetCode/Easy/First%20Matching%20Character%20From%20Both%20Ends) | [LeetCode](https://leetcode.com/problems/first-matching-character-from-both-ends/) | Easy | 04 Dec 2026 | 08:17 am |
+| 392 | [Resulting String After Adjacent Removals](./LeetCode/Medium/Resulting%20String%20After%20Adjacent%20Removals) | [LeetCode](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | Medium | 05 Dec 2026 | 01:57 pm |
