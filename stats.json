@@ -1,12 +1,12 @@
 {
-  "totalSolved": 394,
+  "totalSolved": 395,
   "currentStreak": 60,
   "maxStreak": 60,
   "lastSyncDate": "2026-12-07",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 89,
-    "medium": 226,
+    "medium": 227,
     "hard": 48,
     "basic": 31
   },
@@ -404,7 +404,8 @@
     "LeetCode_First_Matching_Character_From_Both_Ends": true,
     "LeetCode_Resulting_String_After_Adjacent_Removals": true,
     "LeetCode_Valid_Arrangement_of_Pairs": true,
-    "LeetCode_Minimum_Number_of_Food_Buckets_to_Feed_the_Hamsters": true
+    "LeetCode_Minimum_Number_of_Food_Buckets_to_Feed_the_Hamsters": true,
+    "LeetCode_Different_Ways_to_Add_Parentheses": true
   },
   "activityHistory": {
     "2026-08-25": 4,
@@ -510,9 +511,10 @@
     "2026-12-04": 2,
     "2026-12-05": 1,
     "2026-12-06": 1,
-    "2026-12-07": 1
+    "2026-12-07": 2
   },
   "todayProblems": [
-    "Minimum Number of Food Buckets to Feed the Hamsters"
+    "Minimum Number of Food Buckets to Feed the Hamsters",
+    "Different Ways to Add Parentheses"
   ]
 }
