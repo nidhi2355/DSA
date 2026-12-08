@@ -395,3 +395,4 @@
 | 393 | [Valid Arrangement of Pairs](./LeetCode/Hard/Valid%20Arrangement%20of%20Pairs) | [LeetCode](https://leetcode.com/problems/valid-arrangement-of-pairs/) | Hard | 06 Dec 2026 | 04:55 pm |
 | 394 | [Minimum Number of Food Buckets to Feed the Hamsters](./LeetCode/Medium/Minimum%20Number%20of%20Food%20Buckets%20to%20Feed%20the%20Hamsters) | [LeetCode](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium | 07 Dec 2026 | 11:15 am |
 | 395 | [Different Ways to Add Parentheses](./LeetCode/Medium/Different%20Ways%20to%20Add%20Parentheses) | [LeetCode](https://leetcode.com/problems/different-ways-to-add-parentheses/) | Medium | 07 Dec 2026 | 03:31 pm |
+| 396 | [Minimum Average Difference](./LeetCode/Medium/Minimum%20Average%20Difference) | [LeetCode](https://leetcode.com/problems/minimum-average-difference/) | Medium | 08 Dec 2026 | 02:04 pm |
