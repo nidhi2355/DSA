@@ -397,3 +397,4 @@
 | 395 | [Different Ways to Add Parentheses](./LeetCode/Medium/Different%20Ways%20to%20Add%20Parentheses) | [LeetCode](https://leetcode.com/problems/different-ways-to-add-parentheses/) | Medium | 07 Dec 2026 | 03:31 pm |
 | 396 | [Minimum Average Difference](./LeetCode/Medium/Minimum%20Average%20Difference) | [LeetCode](https://leetcode.com/problems/minimum-average-difference/) | Medium | 08 Dec 2026 | 02:04 pm |
 | 397 | [Number of Ways to Split Array](./LeetCode/Medium/Number%20of%20Ways%20to%20Split%20Array) | [LeetCode](https://leetcode.com/problems/number-of-ways-to-split-array/) | Medium | 08 Dec 2026 | 02:23 pm |
+| 398 | [Match Substring After Replacement](./LeetCode/Hard/Match%20Substring%20After%20Replacement) | [LeetCode](https://leetcode.com/problems/match-substring-after-replacement/) | Hard | 09 Dec 2026 | 08:32 am |
