@@ -398,3 +398,4 @@
 | 396 | [Minimum Average Difference](./LeetCode/Medium/Minimum%20Average%20Difference) | [LeetCode](https://leetcode.com/problems/minimum-average-difference/) | Medium | 08 Dec 2026 | 02:04 pm |
 | 397 | [Number of Ways to Split Array](./LeetCode/Medium/Number%20of%20Ways%20to%20Split%20Array) | [LeetCode](https://leetcode.com/problems/number-of-ways-to-split-array/) | Medium | 08 Dec 2026 | 02:23 pm |
 | 398 | [Match Substring After Replacement](./LeetCode/Hard/Match%20Substring%20After%20Replacement) | [LeetCode](https://leetcode.com/problems/match-substring-after-replacement/) | Hard | 09 Dec 2026 | 08:32 am |
+| 399 | [Replace Elements in an Array](./LeetCode/Medium/Replace%20Elements%20in%20an%20Array) | [LeetCode](https://leetcode.com/problems/replace-elements-in-an-array/) | Medium | 10 Dec 2026 | 09:00 am |
