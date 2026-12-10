@@ -400,3 +400,4 @@
 | 398 | [Match Substring After Replacement](./LeetCode/Hard/Match%20Substring%20After%20Replacement) | [LeetCode](https://leetcode.com/problems/match-substring-after-replacement/) | Hard | 09 Dec 2026 | 08:32 am |
 | 399 | [Replace Elements in an Array](./LeetCode/Medium/Replace%20Elements%20in%20an%20Array) | [LeetCode](https://leetcode.com/problems/replace-elements-in-an-array/) | Medium | 10 Dec 2026 | 09:00 am |
 | 400 | [Maximum Number of Integers to Choose From a Range I](./LeetCode/Medium/Maximum%20Number%20of%20Integers%20to%20Choose%20From%20a%20Range%20I) | [LeetCode](https://leetcode.com/problems/maximum-number-of-integers-to-choose-from-a-range-i/) | Medium | 10 Dec 2026 | 09:08 am |
+| 401 | [Append K Integers With Minimal Sum](./LeetCode/Medium/Append%20K%20Integers%20With%20Minimal%20Sum) | [LeetCode](https://leetcode.com/problems/append-k-integers-with-minimal-sum/) | Medium | 10 Dec 2026 | 10:09 am |

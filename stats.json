@@ -1,12 +1,12 @@
 {
-  "totalSolved": 400,
+  "totalSolved": 401,
   "currentStreak": 63,
   "maxStreak": 63,
   "lastSyncDate": "2026-12-10",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 89,
-    "medium": 231,
+    "medium": 232,
     "hard": 49,
     "basic": 31
   },
@@ -410,7 +410,8 @@
     "LeetCode_Number_of_Ways_to_Split_Array": true,
     "LeetCode_Match_Substring_After_Replacement": true,
     "LeetCode_Replace_Elements_in_an_Array": true,
-    "LeetCode_Maximum_Number_of_Integers_to_Choose_From_a_Range_I": true
+    "LeetCode_Maximum_Number_of_Integers_to_Choose_From_a_Range_I": true,
+    "LeetCode_Append_K_Integers_With_Minimal_Sum": true
   },
   "activityHistory": {
     "2026-08-25": 4,
@@ -519,10 +520,11 @@
     "2026-12-07": 2,
     "2026-12-08": 2,
     "2026-12-09": 1,
-    "2026-12-10": 2
+    "2026-12-10": 3
   },
   "todayProblems": [
     "Replace Elements in an Array",
-    "Maximum Number of Integers to Choose From a Range I"
+    "Maximum Number of Integers to Choose From a Range I",
+    "Append K Integers With Minimal Sum"
   ]
 }
