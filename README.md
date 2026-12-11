@@ -401,3 +401,4 @@
 | 399 | [Replace Elements in an Array](./LeetCode/Medium/Replace%20Elements%20in%20an%20Array) | [LeetCode](https://leetcode.com/problems/replace-elements-in-an-array/) | Medium | 10 Dec 2026 | 09:00 am |
 | 400 | [Maximum Number of Integers to Choose From a Range I](./LeetCode/Medium/Maximum%20Number%20of%20Integers%20to%20Choose%20From%20a%20Range%20I) | [LeetCode](https://leetcode.com/problems/maximum-number-of-integers-to-choose-from-a-range-i/) | Medium | 10 Dec 2026 | 09:08 am |
 | 401 | [Append K Integers With Minimal Sum](./LeetCode/Medium/Append%20K%20Integers%20With%20Minimal%20Sum) | [LeetCode](https://leetcode.com/problems/append-k-integers-with-minimal-sum/) | Medium | 10 Dec 2026 | 10:09 am |
+| 402 | [Subsequence After One Replacement](./LeetCode/Medium/Subsequence%20After%20One%20Replacement) | [LeetCode](https://leetcode.com/problems/subsequence-after-one-replacement/) | Medium | 11 Dec 2026 | 09:53 am |
