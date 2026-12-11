@@ -1,12 +1,12 @@
 {
-  "totalSolved": 403,
+  "totalSolved": 404,
   "currentStreak": 64,
   "maxStreak": 64,
   "lastSyncDate": "2026-12-11",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 90,
-    "medium": 233,
+    "medium": 234,
     "hard": 49,
     "basic": 31
   },
@@ -413,7 +413,8 @@
     "LeetCode_Maximum_Number_of_Integers_to_Choose_From_a_Range_I": true,
     "LeetCode_Append_K_Integers_With_Minimal_Sum": true,
     "LeetCode_Subsequence_After_One_Replacement": true,
-    "LeetCode_Reverse_Prefix_of_Word": true
+    "LeetCode_Reverse_Prefix_of_Word": true,
+    "LeetCode_Splitting_a_String_Into_Descending_Consecutive_Values": true
   },
   "activityHistory": {
     "2026-08-25": 4,
@@ -523,10 +524,11 @@
     "2026-12-08": 2,
     "2026-12-09": 1,
     "2026-12-10": 3,
-    "2026-12-11": 2
+    "2026-12-11": 3
   },
   "todayProblems": [
     "Subsequence After One Replacement",
-    "Reverse Prefix of Word"
+    "Reverse Prefix of Word",
+    "Splitting a String Into Descending Consecutive Values"
   ]
 }

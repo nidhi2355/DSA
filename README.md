@@ -403,3 +403,4 @@
 | 401 | [Append K Integers With Minimal Sum](./LeetCode/Medium/Append%20K%20Integers%20With%20Minimal%20Sum) | [LeetCode](https://leetcode.com/problems/append-k-integers-with-minimal-sum/) | Medium | 10 Dec 2026 | 10:09 am |
 | 402 | [Subsequence After One Replacement](./LeetCode/Medium/Subsequence%20After%20One%20Replacement) | [LeetCode](https://leetcode.com/problems/subsequence-after-one-replacement/) | Medium | 11 Dec 2026 | 09:53 am |
 | 403 | [Reverse Prefix of Word](./LeetCode/Easy/Reverse%20Prefix%20of%20Word) | [LeetCode](https://leetcode.com/problems/reverse-prefix-of-word/) | Easy | 11 Dec 2026 | 07:28 pm |
+| 404 | [Splitting a String Into Descending Consecutive Values](./LeetCode/Medium/Splitting%20a%20String%20Into%20Descending%20Consecutive%20Values) | [LeetCode](https://leetcode.com/problems/splitting-a-string-into-descending-consecutive-values/) | Medium | 11 Dec 2026 | 07:43 pm |
