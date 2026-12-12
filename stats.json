@@ -1,12 +1,12 @@
 {
-  "totalSolved": 404,
-  "currentStreak": 64,
-  "maxStreak": 64,
-  "lastSyncDate": "2026-12-11",
-  "todayCount": 3,
+  "totalSolved": 405,
+  "currentStreak": 65,
+  "maxStreak": 65,
+  "lastSyncDate": "2026-12-12",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 90,
-    "medium": 234,
+    "medium": 235,
     "hard": 49,
     "basic": 31
   },
@@ -414,7 +414,8 @@
     "LeetCode_Append_K_Integers_With_Minimal_Sum": true,
     "LeetCode_Subsequence_After_One_Replacement": true,
     "LeetCode_Reverse_Prefix_of_Word": true,
-    "LeetCode_Splitting_a_String_Into_Descending_Consecutive_Values": true
+    "LeetCode_Splitting_a_String_Into_Descending_Consecutive_Values": true,
+    "LeetCode_Maximum_Product_of_Three_Elements_After_One_Replacement": true
   },
   "activityHistory": {
     "2026-08-25": 4,
@@ -524,11 +525,10 @@
     "2026-12-08": 2,
     "2026-12-09": 1,
     "2026-12-10": 3,
-    "2026-12-11": 3
+    "2026-12-11": 3,
+    "2026-12-12": 1
   },
   "todayProblems": [
-    "Subsequence After One Replacement",
-    "Reverse Prefix of Word",
-    "Splitting a String Into Descending Consecutive Values"
+    "Maximum Product of Three Elements After One Replacement"
   ]
 }

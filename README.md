@@ -404,3 +404,4 @@
 | 402 | [Subsequence After One Replacement](./LeetCode/Medium/Subsequence%20After%20One%20Replacement) | [LeetCode](https://leetcode.com/problems/subsequence-after-one-replacement/) | Medium | 11 Dec 2026 | 09:53 am |
 | 403 | [Reverse Prefix of Word](./LeetCode/Easy/Reverse%20Prefix%20of%20Word) | [LeetCode](https://leetcode.com/problems/reverse-prefix-of-word/) | Easy | 11 Dec 2026 | 07:28 pm |
 | 404 | [Splitting a String Into Descending Consecutive Values](./LeetCode/Medium/Splitting%20a%20String%20Into%20Descending%20Consecutive%20Values) | [LeetCode](https://leetcode.com/problems/splitting-a-string-into-descending-consecutive-values/) | Medium | 11 Dec 2026 | 07:43 pm |
+| 405 | [Maximum Product of Three Elements After One Replacement](./LeetCode/Medium/Maximum%20Product%20of%20Three%20Elements%20After%20One%20Replacement) | [LeetCode](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | Medium | 12 Dec 2026 | 09:12 am |
