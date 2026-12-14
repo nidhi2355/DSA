@@ -412,3 +412,4 @@
 | 410 | [Find Missing Elements](./LeetCode/Easy/Find%20Missing%20Elements) | [LeetCode](https://leetcode.com/problems/find-missing-elements/) | Easy | 14 Dec 2026 | 03:43 pm |
 | 411 | [Missing in Array](./GeeksForGeeks/Easy/Missing%20in%20Array) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/missing-number-in-array1416/1) | Easy | 14 Dec 2026 | 03:52 pm |
 | 412 | [Bubble Sort](./GeeksForGeeks/Easy/Bubble%20Sort) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/bubble-sort/1) | Easy | 14 Dec 2026 | 03:58 pm |
+| 413 | [Multiply 2 Matrices](./GeeksForGeeks/Medium/Multiply%202%20Matrices) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/multiply-2-matrices4144/1) | Medium | 14 Dec 2026 | 04:42 pm |
