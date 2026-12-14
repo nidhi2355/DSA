@@ -1,11 +1,11 @@
 {
-  "totalSolved": 409,
+  "totalSolved": 410,
   "currentStreak": 67,
   "maxStreak": 67,
   "lastSyncDate": "2026-12-14",
-  "todayCount": 3,
+  "todayCount": 4,
   "difficultyCounts": {
-    "easy": 92,
+    "easy": 93,
     "medium": 236,
     "hard": 50,
     "basic": 31
@@ -419,7 +419,8 @@
     "LeetCode_Replace_All_Digits_with_Characters": true,
     "LeetCode_Count_Fertile_Pyramids_in_a_Land": true,
     "LeetCode_Reverse_String": true,
-    "LeetCode_Find_All_Duplicates_in_an_Array": true
+    "LeetCode_Find_All_Duplicates_in_an_Array": true,
+    "LeetCode_Find_Missing_Elements": true
   },
   "activityHistory": {
     "2026-08-25": 4,
@@ -532,11 +533,12 @@
     "2026-12-11": 3,
     "2026-12-12": 1,
     "2026-12-13": 1,
-    "2026-12-14": 3
+    "2026-12-14": 4
   },
   "todayProblems": [
     "Count Fertile Pyramids in a Land",
     "Reverse String",
-    "Find All Duplicates in an Array"
+    "Find All Duplicates in an Array",
+    "Find Missing Elements"
   ]
 }

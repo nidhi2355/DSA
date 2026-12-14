@@ -409,3 +409,4 @@
 | 407 | [Count Fertile Pyramids in a Land](./LeetCode/Hard/Count%20Fertile%20Pyramids%20in%20a%20Land) | [LeetCode](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | Hard | 14 Dec 2026 | 09:20 am |
 | 408 | [Reverse String](./LeetCode/Easy/Reverse%20String) | [LeetCode](https://leetcode.com/problems/reverse-string/) | Easy | 14 Dec 2026 | 03:14 pm |
 | 409 | [Find All Duplicates in an Array](./LeetCode/Medium/Find%20All%20Duplicates%20in%20an%20Array) | [LeetCode](https://leetcode.com/problems/find-all-duplicates-in-an-array/) | Medium | 14 Dec 2026 | 03:37 pm |
+| 410 | [Find Missing Elements](./LeetCode/Easy/Find%20Missing%20Elements) | [LeetCode](https://leetcode.com/problems/find-missing-elements/) | Easy | 14 Dec 2026 | 03:43 pm |
