@@ -1,12 +1,12 @@
 {
-  "totalSolved": 414,
-  "currentStreak": 68,
-  "maxStreak": 68,
-  "lastSyncDate": "2026-12-15",
+  "totalSolved": 415,
+  "currentStreak": 69,
+  "maxStreak": 69,
+  "lastSyncDate": "2026-12-16",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 95,
-    "medium": 238,
+    "medium": 239,
     "hard": 50,
     "basic": 31
   },
@@ -424,7 +424,8 @@
     "GeeksForGeeks_Missing_in_Array": true,
     "GeeksForGeeks_Bubble_Sort": true,
     "GeeksForGeeks_Multiply_2_Matrices": true,
-    "LeetCode_Find_All_Groups_of_Farmland": true
+    "LeetCode_Find_All_Groups_of_Farmland": true,
+    "LeetCode_Longest_Non-Decreasing_Subarray_After_Replacing_at_Most_One_Element": true
   },
   "activityHistory": {
     "2026-08-25": 4,
@@ -538,9 +539,10 @@
     "2026-12-12": 1,
     "2026-12-13": 1,
     "2026-12-14": 7,
-    "2026-12-15": 1
+    "2026-12-15": 1,
+    "2026-12-16": 1
   },
   "todayProblems": [
-    "Find All Groups of Farmland"
+    "Longest Non-Decreasing Subarray After Replacing at Most One Element"
   ]
 }

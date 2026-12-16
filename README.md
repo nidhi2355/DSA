@@ -414,3 +414,4 @@
 | 412 | [Bubble Sort](./GeeksForGeeks/Easy/Bubble%20Sort) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/bubble-sort/1) | Easy | 14 Dec 2026 | 03:58 pm |
 | 413 | [Multiply 2 Matrices](./GeeksForGeeks/Medium/Multiply%202%20Matrices) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/multiply-2-matrices4144/1) | Medium | 14 Dec 2026 | 04:42 pm |
 | 414 | [Find All Groups of Farmland](./LeetCode/Medium/Find%20All%20Groups%20of%20Farmland) | [LeetCode](https://leetcode.com/problems/find-all-groups-of-farmland/) | Medium | 15 Dec 2026 | 05:51 am |
+| 415 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](./LeetCode/Medium/Longest%20Non-Decreasing%20Subarray%20After%20Replacing%20at%20Most%20One%20Element) | [LeetCode](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium | 16 Dec 2026 | 09:42 am |
