@@ -1,13 +1,13 @@
 {
-  "totalSolved": 416,
-  "currentStreak": 70,
-  "maxStreak": 70,
-  "lastSyncDate": "2026-12-17",
+  "totalSolved": 417,
+  "currentStreak": 71,
+  "maxStreak": 71,
+  "lastSyncDate": "2026-12-18",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 95,
     "medium": 240,
-    "hard": 50,
+    "hard": 51,
     "basic": 31
   },
   "syncedProblems": {
@@ -426,7 +426,8 @@
     "GeeksForGeeks_Multiply_2_Matrices": true,
     "LeetCode_Find_All_Groups_of_Farmland": true,
     "LeetCode_Longest_Non-Decreasing_Subarray_After_Replacing_at_Most_One_Element": true,
-    "LeetCode_Longest_Arithmetic_Sequence_After_Changing_At_Most_One_Element": true
+    "LeetCode_Longest_Arithmetic_Sequence_After_Changing_At_Most_One_Element": true,
+    "LeetCode_Minimum_Cost_to_Divide_Array_Into_Subarrays": true
   },
   "activityHistory": {
     "2026-08-25": 4,
@@ -542,9 +543,10 @@
     "2026-12-14": 7,
     "2026-12-15": 1,
     "2026-12-16": 1,
-    "2026-12-17": 1
+    "2026-12-17": 1,
+    "2026-12-18": 1
   },
   "todayProblems": [
-    "Longest Arithmetic Sequence After Changing At Most One Element"
+    "Minimum Cost to Divide Array Into Subarrays"
   ]
 }
