@@ -420,3 +420,4 @@
 | 418 | [Check If String Is a Prefix of Array](./LeetCode/Easy/Check%20If%20String%20Is%20a%20Prefix%20of%20Array) | [LeetCode](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Easy | 19 Dec 2026 | 07:41 am |
 | 419 | [Check If Two String Arrays are Equivalent](./LeetCode/Easy/Check%20If%20Two%20String%20Arrays%20are%20Equivalent) | [LeetCode](https://leetcode.com/problems/check-if-two-string-arrays-are-equivalent/) | Easy | 21 Dec 2026 | 02:38 pm |
 | 420 | [Minimum Deletions for At Most K Distinct Characters](./LeetCode/Easy/Minimum%20Deletions%20for%20At%20Most%20K%20Distinct%20Characters) | [LeetCode](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Easy | 22 Dec 2026 | 10:54 am |
+| 421 | [Total Appeal of A String](./LeetCode/Hard/Total%20Appeal%20of%20A%20String) | [LeetCode](https://leetcode.com/problems/total-appeal-of-a-string/) | Hard | 23 Dec 2026 | 09:06 am |
