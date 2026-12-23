@@ -1,13 +1,13 @@
 {
-  "totalSolved": 421,
+  "totalSolved": 422,
   "currentStreak": 3,
   "maxStreak": 72,
   "lastSyncDate": "2026-12-23",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 98,
     "medium": 240,
-    "hard": 52,
+    "hard": 53,
     "basic": 31
   },
   "syncedProblems": {
@@ -431,7 +431,8 @@
     "LeetCode_Check_If_String_Is_a_Prefix_of_Array": true,
     "LeetCode_Check_If_Two_String_Arrays_are_Equivalent": true,
     "LeetCode_Minimum_Deletions_for_At_Most_K_Distinct_Characters": true,
-    "LeetCode_Total_Appeal_of_A_String": true
+    "LeetCode_Total_Appeal_of_A_String": true,
+    "LeetCode_Count_Unique_Characters_of_All_Substrings_of_a_Given_String": true
   },
   "activityHistory": {
     "2026-08-25": 4,
@@ -552,9 +553,10 @@
     "2026-12-19": 1,
     "2026-12-21": 1,
     "2026-12-22": 1,
-    "2026-12-23": 1
+    "2026-12-23": 2
   },
   "todayProblems": [
-    "Total Appeal of A String"
+    "Total Appeal of A String",
+    "Count Unique Characters of All Substrings of a Given String"
   ]
 }
