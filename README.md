@@ -422,3 +422,4 @@
 | 420 | [Minimum Deletions for At Most K Distinct Characters](./LeetCode/Easy/Minimum%20Deletions%20for%20At%20Most%20K%20Distinct%20Characters) | [LeetCode](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | Easy | 22 Dec 2026 | 10:54 am |
 | 421 | [Total Appeal of A String](./LeetCode/Hard/Total%20Appeal%20of%20A%20String) | [LeetCode](https://leetcode.com/problems/total-appeal-of-a-string/) | Hard | 23 Dec 2026 | 09:06 am |
 | 422 | [Count Unique Characters of All Substrings of a Given String](./LeetCode/Hard/Count%20Unique%20Characters%20of%20All%20Substrings%20of%20a%20Given%20String) | [LeetCode](https://leetcode.com/problems/count-unique-characters-of-all-substrings-of-a-given-string/) | Hard | 23 Dec 2026 | 09:11 am |
+| 423 | [Bulb Switcher](./LeetCode/Medium/Bulb%20Switcher) | [LeetCode](https://leetcode.com/problems/bulb-switcher/) | Medium | 24 Dec 2026 | 08:12 am |
