@@ -1,12 +1,12 @@
 {
-  "totalSolved": 423,
-  "currentStreak": 4,
+  "totalSolved": 424,
+  "currentStreak": 5,
   "maxStreak": 72,
-  "lastSyncDate": "2026-12-24",
+  "lastSyncDate": "2026-12-25",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 98,
-    "medium": 241,
+    "medium": 242,
     "hard": 53,
     "basic": 31
   },
@@ -433,7 +433,8 @@
     "LeetCode_Minimum_Deletions_for_At_Most_K_Distinct_Characters": true,
     "LeetCode_Total_Appeal_of_A_String": true,
     "LeetCode_Count_Unique_Characters_of_All_Substrings_of_a_Given_String": true,
-    "LeetCode_Bulb_Switcher": true
+    "LeetCode_Bulb_Switcher": true,
+    "LeetCode_Bulb_Switcher_II": true
   },
   "activityHistory": {
     "2026-08-25": 4,
@@ -555,9 +556,10 @@
     "2026-12-21": 1,
     "2026-12-22": 1,
     "2026-12-23": 2,
-    "2026-12-24": 1
+    "2026-12-24": 1,
+    "2026-12-25": 1
   },
   "todayProblems": [
-    "Bulb Switcher"
+    "Bulb Switcher II"
   ]
 }
