@@ -425,3 +425,4 @@
 | 423 | [Bulb Switcher](./LeetCode/Medium/Bulb%20Switcher) | [LeetCode](https://leetcode.com/problems/bulb-switcher/) | Medium | 24 Dec 2026 | 08:12 am |
 | 424 | [Bulb Switcher II](./LeetCode/Medium/Bulb%20Switcher%20II) | [LeetCode](https://leetcode.com/problems/bulb-switcher-ii/) | Medium | 25 Dec 2026 | 01:42 pm |
 | 425 | [Toggle Light Bulbs](./LeetCode/Easy/Toggle%20Light%20Bulbs) | [LeetCode](https://leetcode.com/problems/toggle-light-bulbs/) | Easy | 26 Dec 2026 | 01:30 pm |
+| 426 | [Design Browser History](./LeetCode/Medium/Design%20Browser%20History) | [LeetCode](https://leetcode.com/problems/design-browser-history/) | Medium | 26 Dec 2026 | 01:44 pm |

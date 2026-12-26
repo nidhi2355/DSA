@@ -1,12 +1,12 @@
 {
-  "totalSolved": 425,
+  "totalSolved": 426,
   "currentStreak": 6,
   "maxStreak": 72,
   "lastSyncDate": "2026-12-26",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 99,
-    "medium": 242,
+    "medium": 243,
     "hard": 53,
     "basic": 31
   },
@@ -435,7 +435,8 @@
     "LeetCode_Count_Unique_Characters_of_All_Substrings_of_a_Given_String": true,
     "LeetCode_Bulb_Switcher": true,
     "LeetCode_Bulb_Switcher_II": true,
-    "LeetCode_Toggle_Light_Bulbs": true
+    "LeetCode_Toggle_Light_Bulbs": true,
+    "LeetCode_Design_Browser_History": true
   },
   "activityHistory": {
     "2026-08-25": 4,
@@ -559,9 +560,10 @@
     "2026-12-23": 2,
     "2026-12-24": 1,
     "2026-12-25": 1,
-    "2026-12-26": 1
+    "2026-12-26": 2
   },
   "todayProblems": [
-    "Toggle Light Bulbs"
+    "Toggle Light Bulbs",
+    "Design Browser History"
   ]
 }
