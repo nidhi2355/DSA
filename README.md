@@ -424,3 +424,4 @@
 | 422 | [Count Unique Characters of All Substrings of a Given String](./LeetCode/Hard/Count%20Unique%20Characters%20of%20All%20Substrings%20of%20a%20Given%20String) | [LeetCode](https://leetcode.com/problems/count-unique-characters-of-all-substrings-of-a-given-string/) | Hard | 23 Dec 2026 | 09:11 am |
 | 423 | [Bulb Switcher](./LeetCode/Medium/Bulb%20Switcher) | [LeetCode](https://leetcode.com/problems/bulb-switcher/) | Medium | 24 Dec 2026 | 08:12 am |
 | 424 | [Bulb Switcher II](./LeetCode/Medium/Bulb%20Switcher%20II) | [LeetCode](https://leetcode.com/problems/bulb-switcher-ii/) | Medium | 25 Dec 2026 | 01:42 pm |
+| 425 | [Toggle Light Bulbs](./LeetCode/Easy/Toggle%20Light%20Bulbs) | [LeetCode](https://leetcode.com/problems/toggle-light-bulbs/) | Easy | 26 Dec 2026 | 01:30 pm |
