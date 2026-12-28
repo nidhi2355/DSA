@@ -1,12 +1,12 @@
 {
-  "totalSolved": 427,
-  "currentStreak": 7,
+  "totalSolved": 428,
+  "currentStreak": 8,
   "maxStreak": 72,
-  "lastSyncDate": "2026-12-27",
+  "lastSyncDate": "2026-12-28",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 100,
-    "medium": 243,
+    "medium": 244,
     "hard": 53,
     "basic": 31
   },
@@ -437,7 +437,8 @@
     "LeetCode_Bulb_Switcher_II": true,
     "LeetCode_Toggle_Light_Bulbs": true,
     "LeetCode_Design_Browser_History": true,
-    "LeetCode_Traffic_Signal_Color": true
+    "LeetCode_Traffic_Signal_Color": true,
+    "LeetCode_Minimum_Lights_to_Illuminate_a_Road": true
   },
   "activityHistory": {
     "2026-08-25": 4,
@@ -562,9 +563,10 @@
     "2026-12-24": 1,
     "2026-12-25": 1,
     "2026-12-26": 2,
-    "2026-12-27": 1
+    "2026-12-27": 1,
+    "2026-12-28": 1
   },
   "todayProblems": [
-    "Traffic Signal Color"
+    "Minimum Lights to Illuminate a Road"
   ]
 }

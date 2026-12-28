@@ -427,3 +427,4 @@
 | 425 | [Toggle Light Bulbs](./LeetCode/Easy/Toggle%20Light%20Bulbs) | [LeetCode](https://leetcode.com/problems/toggle-light-bulbs/) | Easy | 26 Dec 2026 | 01:30 pm |
 | 426 | [Design Browser History](./LeetCode/Medium/Design%20Browser%20History) | [LeetCode](https://leetcode.com/problems/design-browser-history/) | Medium | 26 Dec 2026 | 01:44 pm |
 | 427 | [Traffic Signal Color](./LeetCode/Easy/Traffic%20Signal%20Color) | [LeetCode](https://leetcode.com/problems/traffic-signal-color/) | Easy | 27 Dec 2026 | 02:04 pm |
+| 428 | [Minimum Lights to Illuminate a Road](./LeetCode/Medium/Minimum%20Lights%20to%20Illuminate%20a%20Road) | [LeetCode](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | Medium | 28 Dec 2026 | 12:36 pm |
