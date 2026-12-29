@@ -1,13 +1,13 @@
 {
-  "totalSolved": 429,
-  "currentStreak": 8,
+  "totalSolved": 430,
+  "currentStreak": 9,
   "maxStreak": 72,
-  "lastSyncDate": "2026-12-28",
-  "todayCount": 2,
+  "lastSyncDate": "2026-12-29",
+  "todayCount": 1,
   "difficultyCounts": {
     "easy": 101,
     "medium": 244,
-    "hard": 53,
+    "hard": 54,
     "basic": 31
   },
   "syncedProblems": {
@@ -439,7 +439,8 @@
     "LeetCode_Design_Browser_History": true,
     "LeetCode_Traffic_Signal_Color": true,
     "LeetCode_Minimum_Lights_to_Illuminate_a_Road": true,
-    "LeetCode_Add_to_Array-Form_of_Integer": true
+    "LeetCode_Add_to_Array-Form_of_Integer": true,
+    "LeetCode_Maximum_Profit_from_Valid_Topological_Order_in_DAG": true
   },
   "activityHistory": {
     "2026-08-25": 4,
@@ -565,10 +566,10 @@
     "2026-12-25": 1,
     "2026-12-26": 2,
     "2026-12-27": 1,
-    "2026-12-28": 2
+    "2026-12-28": 2,
+    "2026-12-29": 1
   },
   "todayProblems": [
-    "Minimum Lights to Illuminate a Road",
-    "Add to Array-Form of Integer"
+    "Maximum Profit from Valid Topological Order in DAG"
   ]
 }
