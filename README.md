@@ -430,3 +430,4 @@
 | 428 | [Minimum Lights to Illuminate a Road](./LeetCode/Medium/Minimum%20Lights%20to%20Illuminate%20a%20Road) | [LeetCode](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | Medium | 28 Dec 2026 | 12:36 pm |
 | 429 | [Add to Array-Form of Integer](./LeetCode/Easy/Add%20to%20Array-Form%20of%20Integer) | [LeetCode](https://leetcode.com/problems/add-to-array-form-of-integer/) | Easy | 28 Dec 2026 | 01:00 pm |
 | 430 | [Maximum Profit from Valid Topological Order in DAG](./LeetCode/Hard/Maximum%20Profit%20from%20Valid%20Topological%20Order%20in%20DAG) | [LeetCode](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) | Hard | 29 Dec 2026 | 08:36 am |
+| 431 | [Kth Distinct String in an Array](./LeetCode/Easy/Kth%20Distinct%20String%20in%20an%20Array) | [LeetCode](https://leetcode.com/problems/kth-distinct-string-in-an-array/) | Easy | 30 Dec 2026 | 06:41 pm |

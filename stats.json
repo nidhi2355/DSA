@@ -1,11 +1,11 @@
 {
-  "totalSolved": 430,
-  "currentStreak": 9,
+  "totalSolved": 431,
+  "currentStreak": 10,
   "maxStreak": 72,
-  "lastSyncDate": "2026-12-29",
+  "lastSyncDate": "2026-12-30",
   "todayCount": 1,
   "difficultyCounts": {
-    "easy": 101,
+    "easy": 102,
     "medium": 244,
     "hard": 54,
     "basic": 31
@@ -440,7 +440,8 @@
     "LeetCode_Traffic_Signal_Color": true,
     "LeetCode_Minimum_Lights_to_Illuminate_a_Road": true,
     "LeetCode_Add_to_Array-Form_of_Integer": true,
-    "LeetCode_Maximum_Profit_from_Valid_Topological_Order_in_DAG": true
+    "LeetCode_Maximum_Profit_from_Valid_Topological_Order_in_DAG": true,
+    "LeetCode_Kth_Distinct_String_in_an_Array": true
   },
   "activityHistory": {
     "2026-08-25": 4,
@@ -567,9 +568,10 @@
     "2026-12-26": 2,
     "2026-12-27": 1,
     "2026-12-28": 2,
-    "2026-12-29": 1
+    "2026-12-29": 1,
+    "2026-12-30": 1
   },
   "todayProblems": [
-    "Maximum Profit from Valid Topological Order in DAG"
+    "Kth Distinct String in an Array"
   ]
 }
