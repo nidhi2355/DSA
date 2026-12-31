@@ -1,12 +1,12 @@
 {
-  "totalSolved": 432,
+  "totalSolved": 433,
   "currentStreak": 11,
   "maxStreak": 72,
   "lastSyncDate": "2026-12-31",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
     "easy": 103,
-    "medium": 244,
+    "medium": 245,
     "hard": 54,
     "basic": 31
   },
@@ -442,7 +442,8 @@
     "LeetCode_Add_to_Array-Form_of_Integer": true,
     "LeetCode_Maximum_Profit_from_Valid_Topological_Order_in_DAG": true,
     "LeetCode_Kth_Distinct_String_in_an_Array": true,
-    "LeetCode_Find_Center_of_Star_Graph": true
+    "LeetCode_Find_Center_of_Star_Graph": true,
+    "LeetCode_Redundant_Connection": true
   },
   "activityHistory": {
     "2026-08-25": 4,
@@ -571,9 +572,10 @@
     "2026-12-28": 2,
     "2026-12-29": 1,
     "2026-12-30": 1,
-    "2026-12-31": 1
+    "2026-12-31": 2
   },
   "todayProblems": [
-    "Find Center of Star Graph"
+    "Find Center of Star Graph",
+    "Redundant Connection"
   ]
 }
