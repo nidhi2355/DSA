@@ -438,3 +438,4 @@
 | 436 | [Big Countries](./LeetCode/Easy/Big%20Countries) | [LeetCode](https://leetcode.com/problems/big-countries/) | Easy | 01 Jan 2027 | 12:09 pm |
 | 437 | [Not Boring Movies](./LeetCode/Easy/Not%20Boring%20Movies) | [LeetCode](https://leetcode.com/problems/not-boring-movies/) | Easy | 01 Jan 2027 | 12:18 pm |
 | 438 | [Find Customer Referee](./LeetCode/Easy/Find%20Customer%20Referee) | [LeetCode](https://leetcode.com/problems/find-customer-referee/) | Easy | 01 Jan 2027 | 12:23 pm |
+| 439 | [Invalid Tweets](./LeetCode/Easy/Invalid%20Tweets) | [LeetCode](https://leetcode.com/problems/invalid-tweets/) | Easy | 01 Jan 2027 | 12:24 pm |
