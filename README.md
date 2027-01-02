@@ -447,3 +447,4 @@
 | 445 | [Game Play Analysis I](./LeetCode/Easy/Game%20Play%20Analysis%20I) | [LeetCode](https://leetcode.com/problems/game-play-analysis-i/) | Easy | 02 Jan 2027 | 01:26 pm |
 | 446 | [Find Total Time Spent by Each Employee](./LeetCode/Easy/Find%20Total%20Time%20Spent%20by%20Each%20Employee) | [LeetCode](https://leetcode.com/problems/find-total-time-spent-by-each-employee/) | Easy | 02 Jan 2027 | 01:30 pm |
 | 447 | [Number of Unique Subjects Taught by Each Teacher](./LeetCode/Easy/Number%20of%20Unique%20Subjects%20Taught%20by%20Each%20Teacher) | [LeetCode](https://leetcode.com/problems/number-of-unique-subjects-taught-by-each-teacher/) | Easy | 02 Jan 2027 | 06:18 pm |
+| 448 | [Find Followers Count](./LeetCode/Easy/Find%20Followers%20Count) | [LeetCode](https://leetcode.com/problems/find-followers-count/) | Easy | 02 Jan 2027 | 06:24 pm |
