@@ -440,3 +440,4 @@
 | 438 | [Find Customer Referee](./LeetCode/Easy/Find%20Customer%20Referee) | [LeetCode](https://leetcode.com/problems/find-customer-referee/) | Easy | 01 Jan 2027 | 12:23 pm |
 | 439 | [Invalid Tweets](./LeetCode/Easy/Invalid%20Tweets) | [LeetCode](https://leetcode.com/problems/invalid-tweets/) | Easy | 01 Jan 2027 | 12:24 pm |
 | 440 | [Recyclable and Low Fat Products](./LeetCode/Easy/Recyclable%20and%20Low%20Fat%20Products) | [LeetCode](https://leetcode.com/problems/recyclable-and-low-fat-products/) | Easy | 01 Jan 2027 | 12:35 pm |
+| 441 | [Second Largest Digit in a String](./LeetCode/Easy/Second%20Largest%20Digit%20in%20a%20String) | [LeetCode](https://leetcode.com/problems/second-largest-digit-in-a-string/) | Easy | 02 Jan 2027 | 12:18 pm |
