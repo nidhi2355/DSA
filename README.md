@@ -441,3 +441,4 @@
 | 439 | [Invalid Tweets](./LeetCode/Easy/Invalid%20Tweets) | [LeetCode](https://leetcode.com/problems/invalid-tweets/) | Easy | 01 Jan 2027 | 12:24 pm |
 | 440 | [Recyclable and Low Fat Products](./LeetCode/Easy/Recyclable%20and%20Low%20Fat%20Products) | [LeetCode](https://leetcode.com/problems/recyclable-and-low-fat-products/) | Easy | 01 Jan 2027 | 12:35 pm |
 | 441 | [Second Largest Digit in a String](./LeetCode/Easy/Second%20Largest%20Digit%20in%20a%20String) | [LeetCode](https://leetcode.com/problems/second-largest-digit-in-a-string/) | Easy | 02 Jan 2027 | 12:18 pm |
+| 442 | [Remove Digit From Number to Maximize Result](./LeetCode/Easy/Remove%20Digit%20From%20Number%20to%20Maximize%20Result) | [LeetCode](https://leetcode.com/problems/remove-digit-from-number-to-maximize-result/) | Easy | 02 Jan 2027 | 12:26 pm |
