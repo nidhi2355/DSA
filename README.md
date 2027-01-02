@@ -445,3 +445,4 @@
 | 443 | [Minimum Operations to Make a Special Number](./LeetCode/Medium/Minimum%20Operations%20to%20Make%20a%20Special%20Number) | [LeetCode](https://leetcode.com/problems/minimum-operations-to-make-a-special-number/) | Medium | 02 Jan 2027 | 12:47 pm |
 | 444 | [Minimum Swaps to Make Strings Equal](./LeetCode/Medium/Minimum%20Swaps%20to%20Make%20Strings%20Equal) | [LeetCode](https://leetcode.com/problems/minimum-swaps-to-make-strings-equal/) | Medium | 02 Jan 2027 | 01:06 pm |
 | 445 | [Game Play Analysis I](./LeetCode/Easy/Game%20Play%20Analysis%20I) | [LeetCode](https://leetcode.com/problems/game-play-analysis-i/) | Easy | 02 Jan 2027 | 01:26 pm |
+| 446 | [Find Total Time Spent by Each Employee](./LeetCode/Easy/Find%20Total%20Time%20Spent%20by%20Each%20Employee) | [LeetCode](https://leetcode.com/problems/find-total-time-spent-by-each-employee/) | Easy | 02 Jan 2027 | 01:30 pm |
